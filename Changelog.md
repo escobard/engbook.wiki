@@ -1,5 +1,3 @@
-# CHANGELOG - EngBook - react && react-redux && express && mongodb
-
 ## ToDo's - No version, but need to be completed:
 
         - add manual user server side code, potentially include JWT tokens
