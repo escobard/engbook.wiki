@@ -30,6 +30,8 @@ The user must either host the database locally, (to expand on local later) or ho
 
 #### Testing
 
+##### Server
+
 To test the server components (with continous development as of v0.2), type the following command :
 
 ```
@@ -40,6 +42,30 @@ Note that the server components will NOT test unless the database URL has been c
 
 ```
 $ tests/config.js
+```
+
+##### Client
+
+This assumes the user is within the client side directory. To run tests on the client side, run the following command:
+
+```
+$ cd client
+```
+
+Testing will be done with jest snapshots for most components, and with helpers for the redux side. 
+
+Redux testing to come later, with the addition of propTypes defaultProps for jest component testing.
+
+For continuous test development:
+
+```
+$ npm test
+```
+
+To clear obsolete snapshots, and ensure all tests pass run:
+
+```
+$ npm run jest -- -u
 ```
 
 (expand on production installation, etc)
