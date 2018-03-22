@@ -6,11 +6,7 @@ This document is split up into several areas, each with detailed instructions on
 
 ### Server Side
 
-All these commands are assuming you are within the server directory. To access the server directory from the parent directory use the following command:
-
-```
-$ cd server
-```
+All these commands are assuming you are within the parent directory. 
 
 To initiate normal server runtime:
 
@@ -88,3 +84,21 @@ To clear obsolete snapshots, and ensure all tests pass run:
 ```
 $ npm run jest clean
 ```
+
+
+### Running the server and the client together with concurrently:
+
+All these commands are assuming you are within the parent directory. 
+
+To install both the client and the server:
+
+```
+$ npm run init
+```
+
+To run both the client and the server for continous development:
+
+```
+$ npm run dev
+```
+
