@@ -62,3 +62,7 @@ For the stripe API, you will need to create your own account within stripe here:
 
         1) Once within the dashboard, click on the developers tab.
         2) Copy the publishable key and secret key into the correct locations (to be updated)
+        3) Navigate to the /constants folder, open the config.sample.js file.
+	4) Replace the clientID and clientSecret with your own keys.
+	5) Rename config.sample.js file to EXACTLY config-dev.js
+        6) Navigate to the client directory, and edit the .env file with your public / secret keys (to be updated)
