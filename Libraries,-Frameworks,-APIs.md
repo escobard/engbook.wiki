@@ -9,6 +9,16 @@
 
 [MongoDB](https://www.mongodb.com/)
 
+[Passport](https://www.mongodb.com/)
+
+[Mocha](https://mochajs.org/)
+
+[Jest](https://facebook.github.io/jest/)
+
+[Mongoose](http://mongoosejs.com/)
+
+[Stripe](https://stripe.com/ca)
+
 (add other maj libraries here)
 
 ## Inspired by the material from
