@@ -1,4 +1,8 @@
-### IMPORTANT - AS OF V0.3 THESE COMMANDS DO NOT INCLUDE FRONT END OPERATIONS - WILL ADD DOCUMENTATION FOR THIS BEFORE V0.45
+## Application Usage
+
+This wiki assumes that you have already gone through the basic installation process outlined in the [installation wiki](https://github.com/escobard/engbook/wiki/Installation).
+
+This document is split up into several areas, each with detailed instructions on how to use, test, develop, and deploy both the client and server applications.
 
 ### Server Side
 
@@ -8,43 +12,44 @@ All these commands are assuming you are within the server directory. To access t
 $ cd server
 ```
 
-#### Development
-
 To initiate normal server runtime:
 
 ```
-$ node server
+$ node start
 ```
+
+#### Development
 
 To initiate nodemon for continous server development:
 
 ```
-$ npm run dev
+$ npm run server
 ```
 
-To initiate the database:
-
-```
-The user must either host the database locally, (to expand on local later) or host the DB through [https://mlab.com/]
-```
+For instructions on how to set up the mongoDB application please head to the [installation wiki](https://github.com/escobard/engbook/wiki/Installation) 
 
 #### Testing
 
-##### Server
-
-To test the server components (with continous development as of v0.2), type the following command :
-
-```
-$ npm test
-```
-
-Note that the server components will NOT test unless the database URL has been configured within:
+**Note that the server components will NOT test unless the database URL has been configured within:**
 
 ```
 $ tests/config.js
 ```
 
-##### Client
+To initiate the testing runtime with mocha:
+
+```
+$ npm run test
+```
+
+To initate tests with minimal descriptions with mocha:
+
+```
+npm run testmin
+```
+ 
+
+### Client
 
 This assumes the user is within the client side directory. To run tests on the client side, run the following command:
 
@@ -52,26 +57,34 @@ This assumes the user is within the client side directory. To run tests on the c
 $ cd client
 ```
 
+
+#### Development
+
+```
+$ npm start OR yarn start
+```
+
+
+#### Testing
+
 Testing will be done with jest snapshots for most components, and with helpers for the redux side. 
 
 Redux testing to come later, with the addition of propTypes defaultProps for jest component testing.
 
+For basic test runtime:
+
+```
+$ npm run test
+```
+
 For continuous test development:
 
 ```
-$ npm test
+$ npm run jest watch
 ```
 
 To clear obsolete snapshots, and ensure all tests pass run:
 
 ```
-$ npm run jest -- -u
+$ npm run jest clean
 ```
-
-(expand on production installation, etc)
-
-To run this application on production:
-
-* Download the Heroku CLI: [https://devcenter.heroku.com/articles/heroku-cli](https://devcenter.heroku.com/articles/heroku-cli)
-
-* Proper production instructions coming later
