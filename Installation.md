@@ -41,6 +41,8 @@ To run this application you can either create a database online on mlab (recomme
 ## API Keys
 
 (to split documentation into a wiki later, adding API key docs)
+
+### Google API
 For the google oauth API, create your API key from the API console here: https://console.developers.google
 
 	1) Search for the google+ API
@@ -54,3 +56,9 @@ For the google oauth API, create your API key from the API console here: https:/
 	5) Navigate to the /constants folder, open the config.sample.js file.
 	6) Replace the clientID and clientSecret with your own keys.
 	7) Rename config.sample.js file to EXACTLY config-dev.js
+
+### Stripe API
+For the stripe API, you will need to create your own account within stripe here: https://stripe.com/ca
+
+        1) Once within the dashboard, click on the developers tab.
+        2) Copy the publishable key and secret key into the correct locations (to be updated)
