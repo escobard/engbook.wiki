@@ -1,4 +1,4 @@
-(expand on yarn installation, and node.js installation instructions, as well as expo instructions before repository instructions in the future)
+## Installation
 
 Clone the repository from:
 
@@ -6,22 +6,51 @@ Clone the repository from:
 $ git clone https://github.com/escobard/engbook.git
 ```
 
-Install NPM dependencies:
+### Install NPM dependencies:
+
+Make sure you are on the top level repository, run:
 
 ```
-$ npm install (or yarn install)
+$ npm run init
 ```
 
-(expand on server installation, etc)
+### MongoDB setup
+
+To run this application you can either create a database online on mlab (recommended) or set up mongoDB and roboMongo locally.
+
+#### mlab installation
+
+	1) Create your free account at [https://mlab.com](https://mlab.com)
+	2) Create your DB within the dashboard (possibly provide visual references in the future)
+	3) Create your users, and set the priviledges to your DB.
+	4) Copy the URI from the database main page (/databases/database_name) to your clipboard.
+	5) Navigate to the /constants folder, and open the config.sample.js file.
+	6) Replace the mongoURI with your own, success!
+	7) Rename config.sample.js file to EXACTLY config-dev.js
+
+#### local installation
+
+	1) Download the [community server](https://www.mongodb.com/download-center#community)
+	2) Download [roboMongo](https://robomongo.org/download)
+	3) Set up the database / user  locally
+	4) Use roboMongo to visualize data.
+	5) Navigate to the /constants folder, and open the config.sample.js file.
+	6) Replace the mongoURI with your own, success!
+	7) Rename config.sample.js file to EXACTLY config-dev.js
 
 ## API Keys
 
-( to split documentation into a wiki later, adding API key docs)
+(to split documentation into a wiki later, adding API key docs)
 For the google oauth API, create your API key from the API console here: https://console.developers.google
 
-```
-	- search for the google+
-	- create oauth credentials
-	- add cookie restrictions to the API key
-	- place within constants/index.js
-```
+	1) Search for the google+ API
+	2) Create oauth credentials
+	3) Allow the following authorized JS origins for development:
+		- Localhost:5000
+		- Localhost:3000
+	4) Allow authorized URIs:
+		- http://localhost:5000/auth/google/callback
+		- http://localhost:3000/auth/google/callback
+	5) Navigate to the /constants folder, open the config.sample.js file.
+	6) Replace the clientID and clientSecret with your own keys.
+	7) Rename config.sample.js file to EXACTLY config-dev.js
