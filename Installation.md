@@ -65,4 +65,8 @@ For the stripe API, you will need to create your own account within stripe here:
         3) Navigate to the /constants folder, open the config.sample.js file.
 	4) Replace the clientID and clientSecret with your own keys.
 	5) Rename config.sample.js file to EXACTLY config-dev.js
-        6) Navigate to the client directory, and edit the .env file with your public / secret keys (to be updated)
+        6) Navigate to the client directory.
+        7) Create a .env.development and .env.production files.
+        8) Create an environmental variable called REACT_APP_STRIPE_KEY
+        9) add the publishable stripe key to it for both production and development files.
+        9) Enjoy!
