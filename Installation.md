@@ -70,3 +70,10 @@ For the stripe API, you will need to create your own account within stripe here:
         8) Create an environmental variable called REACT_APP_STRIPE_KEY
         9) add the publishable stripe key to it for both production and development files.
         9) Enjoy!
+
+## External services
+
+### Localtunnel
+For testing webhooks locally, this application uses (https://github.com/localtunnel/localtunnel)[https://github.com/localtunnel/localtunnel]
+
+1) expand instructions here later
