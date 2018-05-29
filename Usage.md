@@ -102,3 +102,10 @@ To run both the client and the server for continous development:
 $ npm run dev
 ```
 
+### Running the webhook server with localtunnel
+
+Runs the webhook server with localtunnel to collect mail data
+
+```
+npm run webhook
+```
