@@ -76,4 +76,6 @@ For the stripe API, you will need to create your own account within stripe here:
 ### Localtunnel
 For testing webhooks locally, this application uses (https://github.com/localtunnel/localtunnel)[https://github.com/localtunnel/localtunnel]
 
-1) expand instructions here later
+1) change within parent folder `package.json` `webhook` script.
+2) any random characters will do for the postfix of `-s or --subdomain`.
+3) copy the `subdomain` into the `subdomain property` within line 2 of `sendgrid_webhook.js` to ensure no enable bug catching in case of crashes.
