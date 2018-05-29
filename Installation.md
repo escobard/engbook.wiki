@@ -14,6 +14,8 @@ Make sure you are on the top level repository, run:
 $ npm run init
 ```
 
+## External Services
+
 ### MongoDB setup
 
 To run this application you can either create a database online on mlab (recommended) or set up mongoDB and roboMongo locally.
@@ -37,6 +39,14 @@ To run this application you can either create a database online on mlab (recomme
 	5) Navigate to the /constants folder, and open the config.sample.js file.
 	6) Replace the mongoURI with your own, success!
 	7) Rename config.sample.js file to EXACTLY config-dev.js
+
+
+### Localtunnel
+For testing webhooks locally, this application uses (https://github.com/localtunnel/localtunnel)[https://github.com/localtunnel/localtunnel]
+
+1) change within parent folder `package.json` `webhook` script.
+2) any random characters will do for the postfix of `-s or --subdomain`.
+3) copy the `subdomain` into the `subdomain property` within line 2 of `sendgrid_webhook.js` to ensure no enable bug catching in case of crashes.
 
 ## API Keys
 
@@ -71,11 +81,12 @@ For the stripe API, you will need to create your own account within stripe here:
         9) add the publishable stripe key to it for both production and development files.
         9) Enjoy!
 
+### Sendgrid Setup
+Create your account within: https://app.sendgrid.com/
+1) Navigate to Settings > API Keys
+2) Copy the API Key within constants/config-dev for development and constants/config-prod for production
+3) 
+
+#### API Key
+
 ## External services
-
-### Localtunnel
-For testing webhooks locally, this application uses (https://github.com/localtunnel/localtunnel)[https://github.com/localtunnel/localtunnel]
-
-1) change within parent folder `package.json` `webhook` script.
-2) any random characters will do for the postfix of `-s or --subdomain`.
-3) copy the `subdomain` into the `subdomain property` within line 2 of `sendgrid_webhook.js` to ensure no enable bug catching in case of crashes.
