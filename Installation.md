@@ -83,9 +83,11 @@ For the stripe API, you will need to create your own account within stripe here:
 
 ### Sendgrid Setup
 Create your account within: https://app.sendgrid.com/
+
 1) Navigate to Settings > API Keys
 2) Copy the API Key within constants/config-dev for development and constants/config-prod for production
-3) 
+3) Navigate to Settings > Mail Settings > Event Notifications.
+4) Copy the full localtunnel `full URL` (can be found within the console runtime log) for development and production server URL with the extension `/api/jobs/webhooks` to track mail stats. 
 
 #### API Key
 
